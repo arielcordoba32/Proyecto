@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Registro | Comienza a Aprender Hoy</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <meta
+      name="description"
+      content="Regístrate en pocos segundos para acceder a tu panel de usuario, guardar tu progreso y disfrutar de todo nuestro contenido exclusivo."
+    />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.png" />
+
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+  </head>
+
+  <body>
+    <header>
+      <figure>
+        <img
+          src="img/home/logo.jpg"
+          width="150"
+          alt="Imagen de Conquer Academy"
+        />
+      </figure>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="quienes_somos.html">Quiénes somos</a></li>
+          <li><a href="cursos.html">Cursos</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="registro.html">Registro</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <hr />
+    </header>
+
+    <main>
+      <section>
+        <h1>Registro de Usuario</h1>
+        <p>
+          Completa el siguiente formulario para crear tu cuenta y comenzar a
+          aprender con nosotros.
+        </p>
+      </section>
+      <hr />
+      <form method="post" enctype="multipart/form-data">
+        <p>
+          <label for="nombre_completo">Nombre completo:</label>
+          <input
+            type="text"
+            id="nombre_completo"
+            name="nombre_completo"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+          <input
+            type="date"
+            id="fecha_nacimiento"
+            name="fecha_nacimiento"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" required />
+        </p>
+
+        <p>
+          <label for="direccion">Dirección:</label>
+          <input type="text" id="direccion" name="direccion" required />
+        </p>
+
+        <p>
+          <label for="pagina_web">Página web:</label>
+          <input type="url" id="pagina_web" name="pagina_web" required />
+        </p>
+
+        <p>
+          <label for="foto">Foto:</label>
+          <input type="file" id="foto" name="foto" required />
+        </p>
+
+        <p>
+          <label for="biografia">Biografía:</label><br />
+          <textarea
+            id="biografia"
+            rows="5"
+            name="biografia"
+            required
+          ></textarea>
+        </p>
+
+        <button type="submit">Registrarse</button>
+      </form>
+    </main>
+
+    <footer>
+      <hr />
+      <p>
+        &copy; 2026 Conquer Academy. <a href="aviso_legal.html">Aviso legal</a>
+      </p>
+    </footer>
+  </body>
+</html>
